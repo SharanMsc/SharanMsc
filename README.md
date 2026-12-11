@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sharan S
 
-<!--
-**SharanMsc/SharanMsc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Native Android Developer | 5+ years of professional experience**
 
-Here are some ideas to get you started:
+I build, maintain, and improve Android applications using Kotlin and Java, focusing on modern UI, reliable integrations, and maintainable architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical expertise
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Kotlin, Java |
+| Android UI | Jetpack Compose, Android SDK, XML |
+| Architecture | MVVM, Kotlin Coroutines, Flow |
+| Networking | REST APIs, Retrofit, OkHttp |
+| Data and backend | Room, SQLite, Firebase |
+| Dependency injection | Hilt |
+| Media | Media3, ExoPlayer |
+| Tools | Android Studio, Gradle, Git |
+
+## Areas of focus
+
+- Native Android application development
+- Jetpack Compose UI development
+- API and Firebase integration
+- Application debugging and crash resolution
+- Gradle build troubleshooting
+- Offline-capable mobile experiences
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sharan-s-62a890451/) · [Public repositories](https://github.com/SharanMsc?tab=repositories)
