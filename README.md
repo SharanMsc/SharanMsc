@@ -28,4 +28,4 @@ I build, maintain, and improve Android applications using Kotlin and Java, focus
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/sharan-s-62a890451/) · [Public repositories](https://github.com/SharanMsc?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/sharan-android-developer) · [Public repositories](https://github.com/SharanMsc?tab=repositories)
